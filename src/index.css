@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Playfair Display", Georgia, serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Premium Luxury Black & Gold Color Tokens */
+  --color-gold-50: #FDFBF0;
+  --color-gold-100: #F6F1CE;
+  --color-gold-200: #ECDFA0;
+  --color-gold-300: #DECB71;
+  --color-gold-400: #D0B348;
+  --color-gold-500: #D4AF37; /* Primary Gold */
+  --color-gold-600: #B28F27;
+  --color-gold-700: #8E701C;
+  --color-gold-800: #6B5213;
+  --color-gold-900: #49360A;
+
+  --color-luxury-black: #0B0B0B;
+  --color-luxury-card: #141414;
+  --color-luxury-border: #232323;
+  --color-luxury-gray: #7F7F7F;
+  --color-luxury-light: #F9F9F9;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    -webkit-tap-highlight-color: transparent;
+  }
+  
+  body {
+    background-color: #FFFFFF;
+    color: #1A1A1A;
+    overflow-x: hidden;
+  }
+
+  /* Custom high-end scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #F4F4F5;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #D4AF37;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #B28F27;
+  }
+}
+
+/* Animations and Utilities */
+@keyframes goldGlow {
+  0%, 100% {
+    box-shadow: 0 0 5px rgba(212, 175, 55, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.4);
+  }
+}
+
+.gold-glow {
+  animation: goldGlow 3s infinite;
+}
+
+/* Glassmorphism custom blur classes */
+.glass {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.glass-dark {
+  background: rgba(20, 20, 20, 0.8);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(212, 175, 55, 0.15);
+}
+
+.text-gold-gradient {
+  background: linear-gradient(135deg, #FFF 30%, #D4AF37 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-text-gradient {
+  background: linear-gradient(135deg, #F6F1CE 0%, #D4AF37 50%, #8E701C 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}

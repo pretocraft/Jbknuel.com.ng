@@ -1,0 +1,8 @@
+{
+  "name": "JKB NUEL ENTERPRISES",
+  "description": "Premium building materials supply, sales, and distribution. Sand, Granite, Timber, Concrete Blocks, and Cement in Lagos, Nigeria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
